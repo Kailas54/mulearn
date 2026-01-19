@@ -17,6 +17,7 @@ import nandhanaImg from '../assets/team/nandhana.jpeg';
 import anfalImg from '../assets/team/anfal.jpeg';
 import vaishanaviImg from '../assets/team/vaishanavi.jpg';
 import amanImg from '../assets/team/muhammed.jpg';
+import deepuImg from '../assets/team/deepu.jpg';
 
 const Team = () => {
     const team = [
@@ -32,9 +33,10 @@ const Team = () => {
         { name: "Vignesh S", role: "Media Co-Lead", image: vigneshImg },
         { name: "Afsana Shaji", role: "Content Lead", image: afsanaImg },
         { name: "Bharat Krishna P", role: "Outreach Lead", image: bharatImg },
-        { name: "Nandhana", role: "Creative Lead", image: nandhanaImg },
+        { name: "Nandana", role: "Creative Lead", image: nandhanaImg },
         { name: "Anfal", role: "Creative Co-Lead", image: anfalImg },
-        { name: "Vaishanavi PV", role: "Design Lead", image: vaishanaviImg },
+        { name: "Vaishnavi PV", role: "Design Lead", image: vaishanaviImg },
+        { name: "Deepu Pradeep", role: "Design Co-Lead", image: deepuImg },
     ].map(member => ({
         ...member,
         link: "#"

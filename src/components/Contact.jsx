@@ -26,7 +26,7 @@ const Contact = () => {
                             </div>
                             <div>
                                 <h3 className="text-xl font-bold text-white mb-2">Email</h3>
-                                <p className="text-gray-400">mulearn@riet.edu.in</p>
+                                <p className="text-gray-400">mulearnriet@gmail.com</p>
                             </div>
                         </div>
 
@@ -36,7 +36,7 @@ const Contact = () => {
                             </div>
                             <div>
                                 <h3 className="text-xl font-bold text-white mb-2">Phone</h3>
-                                <p className="text-gray-400">+91 123 456 7890</p>
+                                <p className="text-gray-400">+91 8547448806</p>
                             </div>
                         </div>
                     </div>

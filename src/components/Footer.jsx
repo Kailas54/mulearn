@@ -15,10 +15,10 @@ const Footer = () => {
                         </p>
                     </div>
                     <div className="flex space-x-6">
-                        <a href="#" className="text-gray-400 hover:text-highlight transition-colors">
+                        <a href="https://www.instagram.com/mulearn_rie?igsh=MWJxdHp0d2I5dTRqcw==" className="text-gray-400 hover:text-highlight transition-colors" target="_blank" rel="noopener noreferrer">
                             <Instagram className="w-5 h-5" />
                         </a>
-                        <a href="#" className="text-gray-400 hover:text-highlight transition-colors">
+                        <a href="https://www.linkedin.com/company/mulearn-rie/" className="text-gray-400 hover:text-highlight transition-colors" target="_blank" rel="noopener noreferrer">
                             <Linkedin className="w-5 h-5" />
                         </a>
                         <a href="#" className="text-gray-400 hover:text-highlight transition-colors">

@@ -7,17 +7,17 @@ const About = () => {
         {
             icon: Target,
             title: "Our Mission",
-            description: "To foster a culture of learning and innovation among students, bridging the gap between academia and industry."
+            description: "To empower students through experiential learning, bridging the gap between academic knowledge and real-world industry requirements."
         },
         {
             icon: Users,
             title: "Community",
-            description: "A vibrant ecosystem of peers, mentors, and industry experts working together to solve real-world problems."
+            description: "An inclusive and collaborative ecosystem where students engage with peers, mentors, and industry experts to exchange ideas and solve practical challenges."
         },
         {
             icon: Zap,
             title: "Innovation",
-            description: "Encouraging out-of-the-box thinking and providing the resources to turn ideas into reality."
+            description: "Fostering forward-thinking mindsets by providing platforms and resources that enable students to transform ideas into impactful solutions."
         }
     ];
 
@@ -27,7 +27,7 @@ const About = () => {
                 <div className="text-center mb-16">
                     <h2 className="text-3xl md:text-5xl font-bold text-white mb-4">About <span className="text-highlight">Us</span></h2>
                     <p className="text-black max-w-2xl mx-auto">
-                        Mulearn RIET is the campus chapter of the GTech μLearn initiative, dedicated to upskilling students and building a strong tech community.
+                        MuLearn RIE is the official campus chapter of the GTech µLearn initiative, dedicated to cultivating a culture of skill-driven learning, innovation, and professional growth among students.
                     </p>
                 </div>
 

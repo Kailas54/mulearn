@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom';
 import { Menu, X, Rocket } from 'lucide-react';
 import { motion, AnimatePresence } from 'framer-motion';
 
-import logo from '../assets/transparent-Photoroom (6).png';
+import logo from '../assets/RIE-logo (2).png';
 
 const Navbar = () => {
     const [isOpen, setIsOpen] = useState(false);
@@ -21,9 +21,9 @@ const Navbar = () => {
         <nav className="fixed w-full z-50 top-0 start-0 border-b border-white/10 bg-primary/70 backdrop-blur-md">
             <div className="max-w-screen-xl flex flex-wrap items-center justify-between mx-auto p-4">
                 <Link to="/" className="flex items-center space-x-3 rtl:space-x-reverse group">
-                    <img src={logo} alt="Mulearn Logo" className="h-15 w-auto group-hover:scale-110 transition-transform" />
+                    <img src={logo} alt="Mulearn Logo" className="h-24 w-auto group-hover:scale-110 transition-transform" />
                     <span className="self-center text-sm font-bold whitespace-nowrap text-black">
-                        RIET <span className="text-highlight"></span>
+                        <span className="text-highlight"></span>
                     </span>
                 </Link>
                 <div className="flex md:order-2 space-x-3 md:space-x-0 rtl:space-x-reverse">
